@@ -1,0 +1,61 @@
+﻿Restaurant_ID,Restaurant_Name,City,Cuisine,Commission_Percent
+R001,Restaurant 001,Delhi,Biryani,15
+R002,Restaurant 002,Mumbai,Chinese,15
+R003,Restaurant 003,Pune,Chinese,20
+R004,Restaurant 004,Bengaluru,Pizza,18
+R005,Restaurant 005,Hyderabad,Biryani,18
+R006,Restaurant 006,Kolkata,Pizza,18
+R007,Restaurant 007,Delhi,Pizza,15
+R008,Restaurant 008,Mumbai,Pizza,18
+R009,Restaurant 009,Pune,Pizza,20
+R010,Restaurant 010,Bengaluru,Chinese,15
+R011,Restaurant 011,Hyderabad,Biryani,20
+R012,Restaurant 012,Kolkata,Desserts,18
+R013,Restaurant 013,Delhi,Biryani,25
+R014,Restaurant 014,Mumbai,Desserts,20
+R015,Restaurant 015,Pune,Chinese,18
+R016,Restaurant 016,Bengaluru,Desserts,20
+R017,Restaurant 017,Hyderabad,Pizza,20
+R018,Restaurant 018,Kolkata,South Indian,15
+R019,Restaurant 019,Delhi,Pizza,15
+R020,Restaurant 020,Mumbai,Pizza,15
+R021,Restaurant 021,Pune,Chinese,15
+R022,Restaurant 022,Bengaluru,North Indian,15
+R023,Restaurant 023,Hyderabad,South Indian,20
+R024,Restaurant 024,Kolkata,Chinese,20
+R025,Restaurant 025,Delhi,South Indian,15
+R026,Restaurant 026,Mumbai,Desserts,15
+R027,Restaurant 027,Pune,South Indian,15
+R028,Restaurant 028,Bengaluru,Biryani,18
+R029,Restaurant 029,Hyderabad,Desserts,15
+R030,Restaurant 030,Kolkata,Biryani,18
+R031,Restaurant 031,Delhi,North Indian,20
+R032,Restaurant 032,Mumbai,Pizza,25
+R033,Restaurant 033,Pune,South Indian,15
+R034,Restaurant 034,Bengaluru,Biryani,18
+R035,Restaurant 035,Hyderabad,Biryani,18
+R036,Restaurant 036,Kolkata,North Indian,25
+R037,Restaurant 037,Delhi,North Indian,15
+R038,Restaurant 038,Mumbai,South Indian,20
+R039,Restaurant 039,Pune,Chinese,20
+R040,Restaurant 040,Bengaluru,South Indian,20
+R041,Restaurant 041,Hyderabad,South Indian,18
+R042,Restaurant 042,Kolkata,Biryani,15
+R043,Restaurant 043,Delhi,Pizza,25
+R044,Restaurant 044,Mumbai,Pizza,20
+R045,Restaurant 045,Pune,South Indian,15
+R046,Restaurant 046,Bengaluru,Pizza,18
+R047,Restaurant 047,Hyderabad,North Indian,15
+R048,Restaurant 048,Kolkata,North Indian,20
+R049,Restaurant 049,Delhi,Chinese,15
+R050,Restaurant 050,Mumbai,Biryani,15
+R051,Restaurant 051,Pune,South Indian,18
+R052,Restaurant 052,Bengaluru,Desserts,15
+R053,Restaurant 053,Hyderabad,North Indian,20
+R054,Restaurant 054,Kolkata,North Indian,18
+R055,Restaurant 055,Delhi,Biryani,18
+R056,Restaurant 056,Mumbai,Biryani,20
+R057,Restaurant 057,Pune,Chinese,18
+R058,Restaurant 058,Bengaluru,Chinese,25
+R059,Restaurant 059,Hyderabad,North Indian,18
+R060,Restaurant 060,Kolkata,Chinese,15

@@ -22,7 +22,7 @@ customer behavior and delivery efficiency.
 5. Summarized the findings
 
 ## Dashboard Preview
-![Dashboard]([images/dashboard.png](https://github.com/Mr-N0B0DY007/Food-Delivery-Analysis-Dashboard/blob/main/images/Food%20Delivery%20Analysis%20Dashboard-images-0.jpg))
+[images/dashboard.png](https://github.com/Mr-N0B0DY007/Food-Delivery-Analysis-Dashboard/blob/main/images/Food%20Delivery%20Analysis%20Dashboard-images-0.jpg)
 
 ## Key Insights
 - [e.g. Most orders are placed between 7 PM to 10 PM]
